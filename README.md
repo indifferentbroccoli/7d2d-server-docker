@@ -38,7 +38,7 @@ Copy the .env.example file to a new file called .env file. Then use either `dock
 > Please make sure to set a strong server password!
 
 > [!IMPORTANT]
-> For security reasons, starting on December 14, builds older than V3.0 will no longer be supported by EOS.
+> For security reasons, starting on December 14 2026, builds older than V3.0 will no longer be supported by EOS.
 > This helps protect players from fake servers with ads and links.
 > Older builds will no longer have access to News, Easy Anti-Cheat, or in-game party voice chat.
 > If you’d like to keep playing on a build older than V3.0, set the crossplatform value to NONE in the platform.cfg file in the root of your game folder. 
